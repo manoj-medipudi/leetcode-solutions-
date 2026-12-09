@@ -13,3 +13,5 @@ class Solution {
         return count <= 1;
     }
 }
+
+//Count the number of decreasing points in the array.
